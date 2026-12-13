@@ -1419,3 +1419,22 @@ const getMinMax = (arr) => {
 console.log(getMinMax([3, 7, 2, 9, 4]));  // { min: 2, max: 9 }
 console.log(getMinMax([5]));       // { min: 5, max: 5 }
 console.log(getMinMax([-1, -5, -3]));   // { min: -5, max: -1 }
+
+// Q101: count the letters in a string
+const countLetters = (str) => {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        let char = str[i];
+
+        if (char.toUpperCase() !== char.toLowerCase()) {
+            count++;
+        }
+    }
+
+    return count;
+}
+
+console.log(countLetters("Hello World 123!"));  // 10
+console.log(countLetters("abc"));               // 3
+console.log(countLetters("123 !@#"));           // 0
