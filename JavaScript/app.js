@@ -1438,3 +1438,20 @@ const countLetters = (str) => {
 console.log(countLetters("Hello World 123!"));  // 10
 console.log(countLetters("abc"));               // 3
 console.log(countLetters("123 !@#"));           // 0
+
+// Q102: get even index elements from an array 
+const getEvenIndexElements = (arr) => {
+  let result = [];
+
+  for (let i = 0; i < arr.length; i++) {
+    if (i % 2 === 0) {
+      result.push(arr[i]);
+    }
+  }
+
+  return result;
+};
+
+console.log(getEvenIndexElements([10, 20, 30, 40, 50])); // [10, 30, 50]
+console.log(getEvenIndexElements(["a", "b", "c", "d"])); // ["a", "c"]
+console.log(getEvenIndexElements([])); // []
