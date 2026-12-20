@@ -1404,7 +1404,7 @@ const getMinMax = (arr) => {
   let min = arr[0];
   let max = arr[0];
 
-  for(let i = 0; i < arr.length; i++) {
+  for (let i = 0; i < arr.length; i++) {
     if (arr[i] < min) {
       min = arr[i];
     }
@@ -1414,32 +1414,32 @@ const getMinMax = (arr) => {
   }
 
   return { min, max };
-}
+};
 
-console.log(getMinMax([3, 7, 2, 9, 4]));  // { min: 2, max: 9 }
-console.log(getMinMax([5]));       // { min: 5, max: 5 }
-console.log(getMinMax([-1, -5, -3]));   // { min: -5, max: -1 }
+console.log(getMinMax([3, 7, 2, 9, 4])); // { min: 2, max: 9 }
+console.log(getMinMax([5])); // { min: 5, max: 5 }
+console.log(getMinMax([-1, -5, -3])); // { min: -5, max: -1 }
 
 // Q101: count the letters in a string
 const countLetters = (str) => {
-    let count = 0;
+  let count = 0;
 
-    for (let i = 0; i < str.length; i++) {
-        let char = str[i];
+  for (let i = 0; i < str.length; i++) {
+    let char = str[i];
 
-        if (char.toUpperCase() !== char.toLowerCase()) {
-            count++;
-        }
+    if (char.toUpperCase() !== char.toLowerCase()) {
+      count++;
     }
+  }
 
-    return count;
-}
+  return count;
+};
 
-console.log(countLetters("Hello World 123!"));  // 10
-console.log(countLetters("abc"));               // 3
-console.log(countLetters("123 !@#"));           // 0
+console.log(countLetters("Hello World 123!")); // 10
+console.log(countLetters("abc")); // 3
+console.log(countLetters("123 !@#")); // 0
 
-// Q102: get even index elements from an array 
+// Q102: get even index elements from an array
 const getEvenIndexElements = (arr) => {
   let result = [];
 
@@ -1455,3 +1455,17 @@ const getEvenIndexElements = (arr) => {
 console.log(getEvenIndexElements([10, 20, 30, 40, 50])); // [10, 30, 50]
 console.log(getEvenIndexElements(["a", "b", "c", "d"])); // ["a", "c"]
 console.log(getEvenIndexElements([])); // []
+
+// Q103: reverse an array using a loop
+const reverseArray = (arr) => {
+  let newArr = [];
+
+  for (let i = arr.length - 1; i >= 0; i--) {
+    newArr.push(arr[i]);
+  }
+
+  return newArr;
+};
+
+console.log(reverseArray([4, 3, 2, 1])); //[4, 3, 2, 1]
+console.log(reverseArray(["r", "v"])); //["v", "r"]
