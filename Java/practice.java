@@ -58,31 +58,35 @@ public class practice {
         System.out.println(exp2);
     }
 
-    // Q6:
+    // Q6: Ternary operator (pass/fail)
     static void q6() {
         Scanner sc = new Scanner(System.in);
-        // int number = 4;
+        System.out.println("Enter marks:");
+        int marks = sc.nextInt();
+        String status = (marks >= 33) ? "PASS" : "FAIL";
+        System.out.println(status);
+    }
 
-        // String type = ((number%2) == 0) ? "even" : "odd";
-        // System.out.println(type);
+    // Q7: if-else-if (income tax)
+    static void q7() {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter income:");
+        int income = sc.nextInt();
+        int tax;
 
-        // int marks = sc.nextInt();
-        // String Status = (marks >= 33) ? "PASS" : "FAIL";
-        // System.out.println(Status);
+        if (income < 500000) {
+            tax = 0;
+        } else if (income < 1000000) {
+            tax = (int) (income * 0.2);
+        } else {
+            tax = (int) (income * 0.3);
+        }
 
-        // int income = sc.nextInt();
-        // int tax;
+        System.out.println("Your tax is: " + tax);
+    }
 
-        // if(income < 500000) {
-        // tax = 0;
-        // } else if(income >= 500000 && income < 1000000){
-        // tax = (int) (income * 0.2);
-        // } else {
-        // tax = (int) (income * 0.3);
-        // }
-
-        // System.out.println("you tax is: " + tax);
-
+    // Q8: switch statement
+    static void q8() {
         int number = 3;
         switch (number) {
             case 1:
@@ -101,9 +105,6 @@ public class practice {
 
     public static void main(String args[]) {
         // q1();
-        // q2();
-        // q3();
-        // q4();
-        q6();
+        q8();
     }
 }
