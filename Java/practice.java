@@ -103,8 +103,37 @@ public class practice {
         }
     }
 
+    // Q9: Calculator using switch
+    static void q9() {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter two numbers and an operator:");
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char operator = sc.next().charAt(0);
+
+        switch (operator) {
+            case '+':
+                System.out.println(a + b);
+                break;
+            case '-':
+                System.out.println(a - b);
+                break;
+            case '*':
+                System.out.println(a * b);
+                break;
+            case '/':
+                System.out.println(a / b);
+                break;
+            case '%':
+                System.out.println(a % b);
+                break;
+            default:
+                System.out.println("Wrong operator");
+        }
+    }
+
     public static void main(String args[]) {
         // q1();
-        q8();
+        q9();
     }
 }
