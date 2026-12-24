@@ -165,9 +165,44 @@ public class practice {
         System.out.println("Sum is = " + sum);
     }
 
+    // Q12: Reverse a number
+    static void q12() {
+        int n = 10899;
+        int rev = 0;
+
+        while (n > 0) {
+            int lastDigit = n % 10;
+            rev = (rev * 10) + lastDigit;
+            n = n / 10;
+        }
+
+        System.out.println(rev);
+    }
+
+    // Q13: do-while with break, and continue in for loop
+    static void q13() {
+        Scanner sc = new Scanner(System.in);
+
+        do {
+            System.out.println("Enter your number:");
+            int n = sc.nextInt();
+            if (n % 10 == 0) {
+                break;
+            }
+            System.out.println(n);
+        } while (true);
+
+        for (int i = 1; i <= 5; i++) {
+            if (i == 3) {
+                continue;
+            }
+            System.out.println(i);
+        }
+    }
+
 
     public static void main(String args[]) {
         // q1();
-        q11();
+        q13();
     }
 }
