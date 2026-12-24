@@ -200,9 +200,77 @@ public class practice {
         }
     }
 
+    // Q14: Check if a number is prime
+    static void q14() {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter n:");
+        int n = sc.nextInt();
+
+        if (n <= 1) {
+            System.out.println(n + " is not prime");
+            return;
+        }
+
+        boolean isPrime = true;
+        for (int i = 2; i <= Math.sqrt(n); i++) {
+            if (n % i == 0) {
+                isPrime = false;
+                break;
+            }
+        }
+
+        if (isPrime) {
+            System.out.println(n + " is prime");
+        } else {
+            System.out.println(n + " is not prime");
+        }
+    }
+
+    // Q15: do-while (sum of even and odd numbers)
+    static void q15() {
+        Scanner sc = new Scanner(System.in);
+
+        int number;
+        int choice;
+        int evenSum = 0;
+        int oddSum = 0;
+
+        do {
+            System.out.println("enter the number");
+            number = sc.nextInt();
+
+            if (number % 2 == 0) {
+                evenSum += number;
+            } else {
+                oddSum += number;
+            }
+
+            System.out.println("Do you want to continue? Press 1 for yes or 0 for no");
+
+            choice = sc.nextInt();
+        } while (choice == 1);
+
+        System.out.println("Sum of even numbers: " + evenSum);
+        System.out.println("Sum of odd numbers: " + oddSum);
+    }
+
+    // Q16: Factorial of a number
+    static void q16() {
+        Scanner sc = new Scanner(System.in);
+        int fact = 1;
+
+        System.out.print("Enter any positive integar: ");
+        int num = sc.nextInt();
+
+        for (int i = 1; i <= num; i++) {
+            fact *= i;
+        }
+
+        System.out.println("factorial of: " + num + " is " + fact);
+    }
 
     public static void main(String args[]) {
         // q1();
-        q13();
+        q16();
     }
 }
