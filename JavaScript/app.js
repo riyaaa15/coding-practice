@@ -1469,3 +1469,16 @@ const reverseArray = (arr) => {
 
 console.log(reverseArray([4, 3, 2, 1])); //[4, 3, 2, 1]
 console.log(reverseArray(["r", "v"])); //["v", "r"]
+
+// Q104: sum of squares of numbers in an array
+const sumOfSquares = (arr) => {
+  let sum = 0;
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i] * arr[i]
+  }
+
+  return sum 
+};
+
+console.log(sumOfSquares([1, 2, 3])) // 14 (1 + 4 + 9)
+console.log(sumOfSquares([]));    // 0
