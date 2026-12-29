@@ -290,8 +290,36 @@ public class practice {
         }
     }
 
+    // Q19: half-pyramid pattern
+    static void q19() {
+        int n = 4;
+
+        for (int line = 1; line <= n; line++) {
+            for (int num = 1; num <= line; num++) {
+                System.out.print(num);
+            }
+            System.out.println();
+        }
+
+    }
+
+    // Q20: CHARACTER pattern
+    static void q20() {
+        int n = 4;
+        char ch = 'A';
+
+        // outer loop
+        for (int line = 1; line <= n; line++) {
+            for (int chars = 1; chars <= line; chars++) {
+                System.out.print(ch);
+                ch++;
+            }
+            System.out.println();
+        }
+    }
+
     public static void main(String args[]) {
         // q1();
-        q18();
+        q20();
     }
 }
