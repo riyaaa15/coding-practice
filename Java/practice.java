@@ -269,8 +269,29 @@ public class practice {
         System.out.println("factorial of: " + num + " is " + fact);
     }
 
+    // Q17: print start pattern
+    static void q17() {
+        for (int line = 1; line <= 4; line++) {
+            for (int star = 1; star <= line; star++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    // Q18: inverted start pattern
+    static void q18() {
+        int n = 4;
+        for (int line = 1; line <= n; line++) {
+            for (int star = 1; star <= n - line + 1; star++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
     public static void main(String args[]) {
         // q1();
-        q16();
+        q18();
     }
 }
