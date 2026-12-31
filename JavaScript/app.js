@@ -1482,3 +1482,21 @@ const sumOfSquares = (arr) => {
 
 console.log(sumOfSquares([1, 2, 3])) // 14 (1 + 4 + 9)
 console.log(sumOfSquares([]));    // 0
+
+// Q105: Count even numbers in an array
+
+const countEvenNumbers = (arr) => {
+  let count = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] % 2 === 0) {
+      count++;
+    }
+  }
+
+  return count;
+};
+
+console.log(countEvenNumbers([1, 2, 3, 4, 6])); // 3
+console.log(countEvenNumbers([1, 3, 5]));       // 0
+console.log(countEvenNumbers([]));              // 0
