@@ -257,9 +257,9 @@ public class practice {
     // Q16: Factorial of a number
     static void q16() {
         Scanner sc = new Scanner(System.in);
-        int fact = 1;
+        long fact = 1;
 
-        System.out.print("Enter any positive integar: ");
+        System.out.print("Enter any positive integer: ");
         int num = sc.nextInt();
 
         for (int i = 1; i <= num; i++) {
@@ -269,7 +269,7 @@ public class practice {
         System.out.println("factorial of: " + num + " is " + fact);
     }
 
-    // Q17: print start pattern
+    // Q17: print star pattern
     static void q17() {
         for (int line = 1; line <= 4; line++) {
             for (int star = 1; star <= line; star++) {
@@ -279,7 +279,7 @@ public class practice {
         }
     }
 
-    // Q18: inverted start pattern
+    // Q18: inverted star pattern
     static void q18() {
         int n = 4;
         for (int line = 1; line <= n; line++) {
@@ -318,8 +318,22 @@ public class practice {
         }
     }
 
+    // Q21: Floyd's triangle
+    static void q21() {
+        int n = 5;
+        int nums = 1;
+        
+        for(int line = 1; line <= n; line++) {
+            for(int num = 1; num <= line; num++) {
+                System.out.print(nums + " ");
+                nums++;
+            }
+            System.out.println();
+        }
+    }
+
     public static void main(String args[]) {
         // q1();
-        q20();
+        q21();
     }
 }
